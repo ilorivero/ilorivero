@@ -2,10 +2,10 @@
 
 Professor no ICEI da PUC Minas e doutorando no PPG em Informática, pesquisando computação afetiva e processamento de sinais fisiológicos.
 
-## 🐍 Minhas contribuições
+## 👾 Minhas contribuições
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ilorivero/ilorivero/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ilorivero/ilorivero/output/github-contribution-grid-snake.svg" />
-  <img alt="Cobrinha comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/ilorivero/ilorivero/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ilorivero/ilorivero/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ilorivero/ilorivero/output/pacman-contribution-graph.svg" />
+  <img alt="Pac-Man comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/ilorivero/ilorivero/output/pacman-contribution-graph.svg" />
 </picture>

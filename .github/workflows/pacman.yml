@@ -1,0 +1,36 @@
+# Gera a animação do Pac-Man comendo o gráfico de contribuições
+# e publica os SVGs no branch "output".
+name: Pac-Man Contribution Graph
+
+on:
+  # Atualiza a cada 5 horas
+  schedule:
+    - cron: "0 */5 * * *"
+  # Permite rodar manualmente pela aba Actions
+  workflow_dispatch:
+  # Roda também a cada push no main
+  push:
+    branches:
+      - main
+
+jobs:
+  generate:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Gera os SVGs do Pac-Man
+        uses: abozanona/pacman-contribution-graph@main
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          games: 'pacman'
+
+      - name: Publica no branch output
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

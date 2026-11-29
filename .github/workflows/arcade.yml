@@ -1,4 +1,4 @@
-# Gera as animações do Pac-Man e do Breakout sobre o gráfico de contribuições
+# Gera as animações do Pac-Man, do Breakout e do Galaga sobre o gráfico de contribuições
 # e publica os SVGs no branch "output".
 name: Arcade Contribution Graphs
 
@@ -21,11 +21,11 @@ jobs:
     timeout-minutes: 20
 
     steps:
-      - name: Gera os SVGs do Pac-Man e do Breakout
+      - name: Gera os SVGs do Pac-Man, do Breakout e do Galaga
         uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: ${{ github.repository_owner }}
-          games: 'pacman,breakout'
+          games: 'pacman,breakout,galaga'
 
       - name: Publica no branch output
         uses: crazy-max/ghaction-github-pages@v4
